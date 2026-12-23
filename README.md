@@ -173,3 +173,10 @@ az ad app credential reset --id <appId> --display-name grafana --years 1
 ```
 
 `appId` goes in `GF_AUTH_AZUREAD_CLIENT_ID`, `password` in `GF_AUTH_AZUREAD_CLIENT_SECRET`, and `tenant` replaces `<tenant-id>` in the two URLs. Then create the Admin, Editor and Viewer app roles and assign users as in [docs/entra-id.md](docs/entra-id.md#3-app-roles).
+
+### Video: Monitor Azure Kubernetes with Prometheus and Grafana
+
+Watch: https://youtu.be/PU7DdbPsvKI
+
+- **Identity**: the [Azure service principal](#azure-service-principal-for-the-azure-videos), with Monitoring Data Reader on the Azure Monitor workspace that Managed Prometheus writes to.
+- **Dashboard**: import [aks/k8s-cluster.json](aks/k8s-cluster.json) and pick the Azure Monitor Managed Service for Prometheus data source. Setup notes and troubleshooting (panels with No data, Pending or missing `ama-metrics` pods): [aks/README.md](aks/README.md).

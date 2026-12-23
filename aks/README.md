@@ -2,6 +2,8 @@
 
 `k8s-cluster.json` is the **Kubernetes / Compute Resources / Cluster** dashboard for Azure Monitor managed service for Prometheus, ready to import into your own Grafana.
 
+Watch: https://youtu.be/PU7DdbPsvKI
+
 Import it: Dashboards → New → Import → upload `k8s-cluster.json`, then pick your **Azure Monitor Managed Service for Prometheus** data source in the dropdown at the top.
 
 ## What changed from Microsoft's copy
